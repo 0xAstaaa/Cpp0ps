@@ -40,7 +40,7 @@
 ### Build
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/CppOps.git
+git clone https://github.com/0xAstaaa/CppOps.git
 cd CppOps
 
 # Initialize dependencies
