@@ -1,0 +1,38 @@
+# Build Artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Project Binary
+CppOps
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+build/
+cmake-build-debug/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+!Makefile
+
+# Test Artifacts
+tests/target
+tests/hard_target
+tests/hard_target_patched
+*.dot
+*.in
+*.out
+cppops_gui.html
+rebuilt_hard.cpp
